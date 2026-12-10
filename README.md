@@ -79,7 +79,7 @@ The project includes:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/Tourist-Destination-Clustering.git
+   git clone https://github.com/iamsafa07-web/Tourist-Destination-Clustering.git
    ```
 
 2. Install the required libraries:
